@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  background-color: #080f24;
+  color: #f5f7ff;
+  font-family: Arial, sans-serif;
+}
+
+.game {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 32px 16px;
+  text-align: center;
+}
+
+.game h1 {
+  color: #ff8a00;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 8px;
+  margin: 24px 0;
+  padding: 12px 8px;
+  border: 1px solid #ff8a00;
+  border-radius: 12px;
+}
+
+.stats p {
+  margin: 0;
+}
+
+#game-board {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.card {
+  aspect-ratio: 1 / 1;
+  background-color: #111b35;
+  border: 2px solid #ff8a00;
+  border-radius: 12px;
+  color: #ffb347;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.card.face-down {
+  position: relative;
+}
+
+.card.face-down::before {
+  content: "★ ★\A★ ★";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  white-space: pre;
+  display: grid;
+  place-items: center;
+  width: 72%;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 30% 25%,
+    #fff4c2,
+    #ffbf32 35%,
+    #ff8a00 65%,
+    #bd4700
+  );
+  box-shadow: 0 0 14px #ff8a00;
+  color: #a82310;
+  font-size: clamp(0.75rem, 3.3vw, 1.6rem);
+  line-height: 1.1;
+}

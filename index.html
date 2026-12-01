@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dragon Ball Memory Match</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <header>
+      <h1>Dragon Ball Memory Match</h1>
+      <p>Flip two cards. Find all eight pairs!</p>
+    </header>
+
+    <section class="stats" aria-label="Game statistics">
+      <p>Moves: <span id="moves">0</span></p>
+      <p>Matches: <span id="matches">0</span> / 8</p>
+      <p>Time: <span id="timer">00:00</span></p>
+    </section>
+
+    <section id="game-board" aria-label="Matching cards">
+      <!-- JavaScript will add the 16 card buttons here. -->
+    </section>
+
+    <p id="message" role="status"></p>
+
+    <button id="restart" type="button">Restart Game</button>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
